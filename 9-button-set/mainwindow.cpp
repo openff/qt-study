@@ -48,7 +48,6 @@ void MainWindow::setQDialogButtonBoxLots(QAbstractButton* s){
 void MainWindow::setQCommandLinkButton(){
     clb=new QCommandLinkButton("进入百度",this);
     clb->setGeometry(300,120,150,50);
-
     connect(clb,SIGNAL(clicked()),this,SLOT(setQCommandLinkButtonLots()));
 }
 
@@ -61,11 +60,11 @@ MainWindow::~MainWindow()
 
 void MainWindow::setQcheckBox(){
     qcb = new QCheckBox("checkBox特性",this);
-    qcb->setGeometry(200,120,100,100);
+    qcb->setGeometry(200,120,150,100);
     qcb->setCheckState(Qt::Checked);
 
     qcb->setTristate(true); //三态模式
-    connect(qcb,SIGNAL(stateChanged(int)),this,SLOT(setQcheckBoxSlots(int )));
+    connect(qcb,SIGNAL(stateChanged(int)),this,SLOT(setQcheckBoxSlots(int)));
 }
 void MainWindow::setQcheckBoxSlots(int s){
     switch (s) {
@@ -164,5 +163,4 @@ void MainWindow::qpbColor(){
 }
 void MainWindow::qpb2Color(){
     this->setStyleSheet("QMainWindow { background-color: rgba(0, 0, 0, 100%); }");
-
 }

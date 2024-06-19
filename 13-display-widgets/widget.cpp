@@ -7,12 +7,13 @@ Widget::Widget(QWidget *parent)
 {
     ui->setupUi(this);
     grid=new QGridLayout(this);
+    //标签控件
     Widget::setLabelImg();
-
+    //文本浏览控件
     Widget::setQTextBrowser();
-
+    //显示进度的控件
     Widget::setQProgressBar();
-
+    //显示计数器
     Widget::setLCD();
 }
 void Widget::setLCD(){
