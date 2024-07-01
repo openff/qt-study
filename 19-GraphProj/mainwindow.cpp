@@ -5,12 +5,10 @@ MainWindow::MainWindow(QWidget *parent)
 {
     setWindowTitle("图形绘制综合案例");
     draw = new drawWidget();
-    setCentralWidget(draw);
+    setCentralWidget(draw); //设置中心控件
 
 
     MainWindow::setToolbar();
-
-
 
     setMinimumSize(600,400);
 
