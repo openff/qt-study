@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>C:/Users/jbj/Pictures/test/v-contact.png</file>
+        <file>C:/Users/jbj/Pictures/test/v-home.png</file>
+        <file>C:/Users/jbj/Pictures/test/v-img.png</file>
+        <file>C:/Users/jbj/Pictures/test/v-record.png</file>
+    </qresource>
+</RCC>
