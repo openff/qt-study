@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/login">
+        <file>resource/img/rbt.jpg</file>
+    </qresource>
+</RCC>
